@@ -1,0 +1,18 @@
+{
+    "name": "Time Series",
+    "build": { "dockerfile": "Dockerfile" },
+    "remoteUser": "vscode",
+    "postCreateCommand": "bash update.sh --setup",
+    "waitFor": "postCreateCommand",
+    "customizations": {
+        "vscode": {
+            "extensions": ["ms-python.python", "ms-toolsai.jupyter"],
+            "settings": {
+                "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+                "files.exclude": { "**/.venv": true, "**/.ipynb_checkpoints": true },
+                "explorer.excludeGitIgnore": false,
+                "files.autoSave": "afterDelay"
+            }
+        }
+    }
+}

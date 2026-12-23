@@ -1,0 +1,13 @@
+# Local student work and generated files
+/work/
+/outputs/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+.env.*
+# Extra safeguard. Store all answer keys in a separate private location.
+*_[Ii]nstructor*.ipynb
+*_[Ss]olution*.ipynb
